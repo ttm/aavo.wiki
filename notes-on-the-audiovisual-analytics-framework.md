@@ -17,7 +17,11 @@ Tasks of the Python server:
 Use multithreading when suitable for one request.
 * Keeps track of data used by the client to avoid bouncing data back and forth.
 * Writes to the SparQL endpoint the data derived from annotations and measuring requested by users (all data?).
-* Translates data uploaded by users to RDF and writes to the SparQL endpoint.
+* [https://github.com/ttm/linkedOpenSocialDatabase/raw/master/paper.pdf](Translates data uploaded by users to RDF) and:
+  - writes to the SparQL endpoint;
+  - renders preliminary ontology (OWL), vocabulary (SKOS);
+  - renders visualizations of these conceptualizations;
+  - try to relate the classes and properties with other ontologies by names and descriptions (strings) or direct relation of classes and properties if RDF is uploaded.
 
 Processing in Javascript:
 * Requests to Python any measurements and data.
