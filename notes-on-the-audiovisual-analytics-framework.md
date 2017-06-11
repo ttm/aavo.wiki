@@ -44,6 +44,8 @@ Processing in Javascript:
 * (maybe, for fun) Allows for setting interface from audio signals (e.g. from mic or audio file).
 
 # further notes
+* Use Skulpt to enable client side python processing?
+
 Visualization method/technique:
   * number of dimensions of data that the visualization handles (Wilkings, 1994).
   * number of dimensions used for visualization (pca 2-3)
