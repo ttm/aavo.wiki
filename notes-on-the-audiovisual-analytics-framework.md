@@ -2,6 +2,8 @@
 
 Also check the [AAVO README.md](https://github.com/ttm/aavo/).
 
+The AAF is idealized as gamified with modes for 1 person, 2 persons (competing), 3 (2 competing + judge).
+
 Processing of data in the SparQL endpoint:
 * for data selection
 * for processing which can take advantage of the data types.
